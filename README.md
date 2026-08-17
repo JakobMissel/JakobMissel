@@ -36,7 +36,46 @@ Hello! My name is Jakob, and I am passionate about game development and research
 
 <h1 align="center">Projects</h1>
 
+
+
+
 <table align="center" width="100%">
+
+<tr>
+    <th colspan="2"><h3>Killer On Board (<a href="https://deadpiegamer.itch.io/killer-on-board">Itch</a> / <a href="https://github.com/deadlap/P606">Github</a>)</h3></th>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://deadpiegamer.itch.io/killer-on-board">
+        <img src="https://github.com/user-attachments/assets/920ab101-885a-43bc-8319-4fee908c2776"
+           style="width:100%; height:auto; border-radius:8px; margin-top:5px;">
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/deadlap/P606">
+        <img src="https://github.com/user-attachments/assets/539ac01f-c70d-47c9-a961-14fd1462c03e"
+           style="width:100%; height:auto; border-radius:8px; margin-top:5px;">
+    </td>
+  </tr>
+
+  <tr>
+    <th colspan="2"><h3>Distant Arm Object Manipulation (<a href="https://github.com/FBKrog/Distant-Arm-Object-Manipulation">Github</a>)</h3></th>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com/FBKrog/Distant-Arm-Object-Manipulation">
+        <img
+          src="https://github.com/user-attachments/assets/481cd9a2-b6e4-498c-963e-8cb0652b55e3"
+          style="width:100%; height:auto; border-radius:8px; margin-top:5px;">
+      </a>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/FBKrog/Distant-Arm-Object-Manipulation">
+        <img
+          src="https://github.com/user-attachments/assets/a1ce5edc-5255-4761-a376-19750611c387"
+          style="width:100%; height:auto; border-radius:8px; margin-top:5px;">
+      </a>
+    </td>
+  </tr>
   
   <tr>
     <th colspan="2"><h3>Masterpieces (<a href="https://beckudrup.itch.io/masterpieces">Itch</a> / <a href="https://github.com/JakobMissel/DOAP-Difficulty-Oriented-Action-Planning">Github</a>)</h3></th>
@@ -70,22 +109,6 @@ Hello! My name is Jakob, and I am passionate about game development and research
     <td align="center" width="50%">
       <a href="https://github.com/Akaidus/VR-game-pait">
         <img src="https://github.com/user-attachments/assets/f5220ade-6eba-4c02-af8e-fbde496b4062"
-           style="width:100%; height:auto; border-radius:8px; margin-top:5px;">
-    </td>
-  </tr>
-
-  <tr>
-    <th colspan="2"><h3>Killer On Board (<a href="https://deadpiegamer.itch.io/killer-on-board">Itch</a> / <a href="https://github.com/deadlap/P606">Github</a>)</h3></th>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
-      <a href="https://deadpiegamer.itch.io/killer-on-board">
-        <img src="https://github.com/user-attachments/assets/920ab101-885a-43bc-8319-4fee908c2776"
-           style="width:100%; height:auto; border-radius:8px; margin-top:5px;">
-    </td>
-    <td align="center" width="50%">
-      <a href="https://github.com/deadlap/P606">
-        <img src="https://github.com/user-attachments/assets/539ac01f-c70d-47c9-a961-14fd1462c03e"
            style="width:100%; height:auto; border-radius:8px; margin-top:5px;">
     </td>
   </tr>
