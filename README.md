@@ -58,7 +58,7 @@ Hello! My name is Jakob, and I am passionate about game development and research
   </tr>
 
   <tr>
-    <th colspan="2"><h3>Distant Arm Object Manipulation (<a href="https://github.com/FBKrog/Distant-Arm-Object-Manipulation">Github</a>)</h3></th>
+    <th colspan="2"><h3>Distant Arm Object Manipulation (<a href="https://deadpiegamer.itch.io/out-of-reach">Itch</a> / <a href="https://github.com/FBKrog/Distant-Arm-Object-Manipulation">Github</a>)</h3></th>
   </tr>
   <tr>
     <td align="center" width="50%">
