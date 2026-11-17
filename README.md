@@ -4,7 +4,6 @@
 Hello! My name is Jakob, and I am passionate about game development and research. In game development, my primary interests are 3D environmental graphics and level design, where I enjoy creating environments that balance aesthetics with interactivity. In research, I explore and develop interactive systems that leverage novel approaches to enhance player experiences.
 </div>
 
-
 ---
 
 <h1 align="center">Education</h1>
@@ -36,9 +35,6 @@ Hello! My name is Jakob, and I am passionate about game development and research
 
 <h1 align="center">Projects</h1>
 
-
-
-
 <table align="center" width="100%">
 
 <tr>
@@ -62,7 +58,7 @@ Hello! My name is Jakob, and I am passionate about game development and research
   </tr>
   <tr>
     <td align="center" width="50%">
-      <a href="https://github.com/FBKrog/Distant-Arm-Object-Manipulation">
+      <a href="https://deadpiegamer.itch.io/out-of-reach">
         <img
           src="https://github.com/user-attachments/assets/481cd9a2-b6e4-498c-963e-8cb0652b55e3"
           style="width:100%; height:auto; border-radius:8px; margin-top:5px;">
