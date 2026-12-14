@@ -37,6 +37,49 @@ Hello! My name is Jakob, and I am passionate about game development and research
 
 <table align="center" width="100%">
 
+
+<table align="center" width="100%">
+
+  <!-- GAME 1 -->
+  <tr>
+    <th colspan="2"><h3>Detective Rivers: The Final Act (<a href="https://rattic-games.itch.io/detective-rivers-the-final-act">Itch</a>)</h3></th>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://rattic-games.itch.io/detective-rivers-the-final-act">
+        <img src="https://github.com/user-attachments/assets/f98601bb-13d0-4659-bf2f-ce7a8114c674"
+"
+             style="width:100%; height:auto; border-radius:8px; margin-top:5px;">
+      </a>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://rattic-games.itch.io/detective-rivers-the-final-act">
+        <img src="https://github.com/user-attachments/assets/5609e473-1a16-4a11-8c07-819a781c2dbf"
+             style="width:100%; height:auto; border-radius:8px; margin-top:5px;">
+      </a>
+    </td>
+  </tr>
+
+  <!-- GAME 2 -->
+  <tr>
+    <th colspan="2"><h3>Aphotic (<a href="https://rattic-games.itch.io/aphotic">Itch</a>)</h3></th>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://rattic-games.itch.io/aphotic">
+        <img src="https://github.com/user-attachments/assets/b31e46b2-f357-497d-a2cc-288f0925de55"
+             style="width:100%; height:auto; border-radius:8px; margin-top:5px;">
+      </a>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://rattic-games.itch.io/aphotic">
+        <img src="https://github.com/user-attachments/assets/e9721826-8b2f-4525-a2e4-4b7d872a91ff"
+      </a>
+    </td>
+</tr>
+
+<!-- GAME 3 -->
+
 <tr>
     <th colspan="2"><h3>Killer On Board (<a href="https://deadpiegamer.itch.io/killer-on-board">Itch</a> / <a href="https://github.com/deadlap/P606">Github</a>)</h3></th>
   </tr>
@@ -52,6 +95,8 @@ Hello! My name is Jakob, and I am passionate about game development and research
            style="width:100%; height:auto; border-radius:8px; margin-top:5px;">
     </td>
   </tr>
+
+  <!-- GAME 4 -->
 
   <tr>
     <th colspan="2"><h3>Distant Arm Object Manipulation (<a href="https://deadpiegamer.itch.io/out-of-reach">Itch</a> / <a href="https://github.com/FBKrog/Distant-Arm-Object-Manipulation">Github</a>)</h3></th>
@@ -72,6 +117,8 @@ Hello! My name is Jakob, and I am passionate about game development and research
       </a>
     </td>
   </tr>
+
+  <!-- GAME 5 -->
   
   <tr>
     <th colspan="2"><h3>Masterpieces (<a href="https://beckudrup.itch.io/masterpieces">Itch</a> / <a href="https://github.com/JakobMissel/DOAP-Difficulty-Oriented-Action-Planning">Github</a>)</h3></th>
@@ -93,6 +140,8 @@ Hello! My name is Jakob, and I am passionate about game development and research
     </td>
   </tr>
 
+  <!-- GAME 6 -->
+
   <tr>
     <th colspan="2"><h3>A.R.M. Bot Adventure (<a href="https://deadpiegamer.itch.io/arm-bot">Itch</a> / <a href="https://github.com/Akaidus/VR-game-pait">Github</a>)</h3></th>
   </tr>
@@ -109,6 +158,8 @@ Hello! My name is Jakob, and I am passionate about game development and research
     </td>
   </tr>
 
+  <!-- GAME 7 -->
+  
   <tr>
     <th colspan="2"><h3>FingerSpelling (<a href="https://github.com/deadlap/P404">Github</a>)</h3></th>
   </tr>
