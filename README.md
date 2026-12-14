@@ -72,8 +72,8 @@ Hello! My name is Jakob, and I am passionate about game development and research
     </td>
     <td align="center" width="50%">
       <a href="https://rattic-games.itch.io/aphotic">
-        <img scr="https://github.com/user-attachments/assets/dba96107-cbcf-447a-af03-e43605c14d06"
-            style="width:100%; height:auto; border-radius:8px; margin-top:5px;">
+        <img src="https://github.com/user-attachments/assets/fb3f84f7-ee9b-4199-a661-1a1c308e2e9f"
+          style="width:100%; height:auto; border-radius:8px; margin-top:5px;">
       </a>
     </td>
 </tr>
