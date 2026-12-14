@@ -47,14 +47,13 @@ Hello! My name is Jakob, and I am passionate about game development and research
   <tr>
     <td align="center" width="50%">
       <a href="https://rattic-games.itch.io/detective-rivers-the-final-act">
-        <img src="https://github.com/user-attachments/assets/f98601bb-13d0-4659-bf2f-ce7a8114c674"
-"
+        <img src="https://github.com/user-attachments/assets/0dccfefd-d56b-4ac7-9ebe-09d970cd1afd"
              style="width:100%; height:auto; border-radius:8px; margin-top:5px;">
       </a>
     </td>
     <td align="center" width="50%">
       <a href="https://rattic-games.itch.io/detective-rivers-the-final-act">
-        <img src="https://github.com/user-attachments/assets/5609e473-1a16-4a11-8c07-819a781c2dbf"
+        <img src="https://github.com/user-attachments/assets/28599dbc-c8a0-4db5-a439-45ce0266d6dc"
              style="width:100%; height:auto; border-radius:8px; margin-top:5px;">
       </a>
     </td>
@@ -67,13 +66,14 @@ Hello! My name is Jakob, and I am passionate about game development and research
   <tr>
     <td align="center" width="50%">
       <a href="https://rattic-games.itch.io/aphotic">
-        <img src="https://github.com/user-attachments/assets/b31e46b2-f357-497d-a2cc-288f0925de55"
+        <img src="https://github.com/user-attachments/assets/e9721826-8b2f-4525-a2e4-4b7d872a91ff"
              style="width:100%; height:auto; border-radius:8px; margin-top:5px;">
       </a>
     </td>
     <td align="center" width="50%">
       <a href="https://rattic-games.itch.io/aphotic">
-        <img src="https://github.com/user-attachments/assets/e9721826-8b2f-4525-a2e4-4b7d872a91ff"
+        <img scr="https://github.com/user-attachments/assets/dba96107-cbcf-447a-af03-e43605c14d06"
+            style="width:100%; height:auto; border-radius:8px; margin-top:5px;">
       </a>
     </td>
 </tr>
