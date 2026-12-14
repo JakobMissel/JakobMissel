@@ -158,24 +158,6 @@ Hello! My name is Jakob, and I am passionate about game development and research
     </td>
   </tr>
 
-  <!-- GAME 7 -->
-  
-  <tr>
-    <th colspan="2"><h3>FingerSpelling (<a href="https://github.com/deadlap/P404">Github</a>)</h3></th>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
-      <a href="https://github.com/deadlap/P404">
-        <img src="https://github.com/user-attachments/assets/5cd48bb6-dbaf-4cca-85b0-2912b8768ee9"
-           style="width:100%; height:auto; border-radius:8px; margin-top:5px;">
-    </td>
-    <td align="center" width="50%">
-      <a href="https://github.com/deadlap/P404">
-        <img src="https://github.com/user-attachments/assets/5c2c554c-e475-4703-8e8f-6f1e65ace138"
-           style="width:100%; height:auto; border-radius:8px; margin-top:5px;">
-    </td>
-  </tr>
-
 </table>
 
 
