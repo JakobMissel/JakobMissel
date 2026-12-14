@@ -176,6 +176,7 @@ Hello! My name is Jakob, and I am passionate about game development and research
 <h1 align="center">Skills</h1>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=unity" height="50" alt="Unity"/>
+  <img src="https://skillicons.dev/icons?i=cs" height="50" alt="C#"/>
   <img src="https://github.com/user-attachments/assets/84c4f7a9-1f89-4499-b56c-b72d94084fc6" height="50" alt="Blender"/>
   <img src="https://skillicons.dev/icons?i=figma" height="50" alt="Figma"/>
   <img src="https://github.com/user-attachments/assets/a2702c2c-37fc-4399-b36c-e650d988de9a" height="50" alt="3D Substance Painter"/>
